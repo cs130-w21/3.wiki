@@ -42,18 +42,22 @@ Once created, you will now notice the workout in your table of workouts and on y
 
 ## Profile
 
-Under the profile tab, you will find basic information about your account and have the ability to add or remove friends.
+Under the "Profile" tab, you will find basic information about your account and have the ability to add or remove friends.
 
 *INSERT PICTURE OF PROFILE TAB*
 
-To add a friend, simply input the email corresponding to their account and click "Add". If your friend does not have an account under that email then you will see an error alert, otherwise your new friend will appear in your profile. You can then just as easily remove them from your friends list by clicking "Remove".
+To add a friend, simply input the email corresponding to their account and click the add icon. If your friend does not have an account under that email then you will see an error alert, otherwise your new friend will appear in your profile. You can then just as easily remove them from your friends list by clicking the remove icon.
 
 ## Friends
 
-Under the friends tab, you will be able to see your friends' workouts and exercises and add any you like to your account.
+Under the "Friends" tab, you will be able to see your friends' workouts and exercises and add any you like to your account.
 
 *INSERT PICTURE OF FRIENDS TAB*
 
 *INSERT PICTURE OF ADDING A FRIEND'S WORKOUT*
 
-**MORE COMING SOON**
+Adding a friend's workout is super simple! Just click the save icon next to a workout you would like to save and confirm your action in the popup. Now, if you go back to your workouts under the workouts tab, you'll notice the saved workout there with all of its exercises as well.
+
+## Logout
+
+To logout of Sidero, simply click the logout button in the top right corner of the platform from wherever you are! Better yet, if you close Sidero while still being logged-in, then when you come back later on you will still be logged-in... magic!
