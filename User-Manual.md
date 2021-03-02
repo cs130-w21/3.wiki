@@ -4,7 +4,7 @@ Sidero is a simple web app that combines social media and exercise to create a p
 
 ## Installation (Not!)
 
-Since Sidero is a web app, using it is super simple and installation free! Simply navigate to our webpage here [EDIT THIS LINK](https://www.amazon.com) and follow the steps below to get started. 
+Since Sidero is a web app, using it is super simple and installation free! Simply navigate to our webpage [here](http://sidero.us-west-1.elasticbeanstalk.com/) and follow the steps below to get started. 
 
 ## Getting Started
 
